@@ -1,0 +1,5 @@
+{
+  "name": "Numel Travel",
+  "description": "A global travel platform connecting digital nomads, explorers, and enthusiasts for shared experiences and networking.",
+  "requestFramePermissions": ["geolocation"]
+}
